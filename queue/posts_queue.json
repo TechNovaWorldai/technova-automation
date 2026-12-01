@@ -652,9 +652,10 @@
     "image_prompt": "A stylized, forward-looking illustration depicting a clear, uncluttered path winding through abstract, glowing conceptual data spheres and simple, intuitive drag-and-drop interface elements, leading towards a more intricate, but still accessible, coding environment in the distance. The foreground shows a person's hand intuitively interacting with a holographic, no-code AI interface, while Python code elements are subtly visible further along the path, suggesting a progression. The color palette is modern and clean, using cool blues, purples, and soft greens with bright, focused highlights to convey clarity and future-readiness, emphasizing a structured, empowering journey into AI learning.",
     "schedule_time": "",
     "added_at": "2026-11-29T21:52:44.560999",
-    "status": "pending",
-    "attempts": 0,
-    "last_error": ""
+    "status": "failed",
+    "attempts": 1,
+    "last_error": "401 Unauthorized: LinkedIn token has expired.\nFix: go to https://developer.linkedin.com/tools/oauth, generate a new token,\nthen update LINKEDIN_ACCESS_TOKEN in your GitHub Secrets or .env file.",
+    "updated_at": "2026-12-01T21:51:35.384250"
   },
   {
     "id": 48,
