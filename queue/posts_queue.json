@@ -666,9 +666,10 @@
     "image_prompt": "A split-screen composition contrasting two distinct paths. On the left, a winding, somewhat overgrown path with generic, subtly limited tools (like a basic, partially obscured chatbot interface) under a slightly overcast sky, representing free AI. On the right, a clear, well-lit superhighway leading to a vibrant, futuristic cityscape with sophisticated, interconnected AI tools (visualized as sleek, glowing data streams and advanced dashboards) under a bright, optimistic sky, embodying the benefits of paid AI. The overall mood is clean, modern, and tech-editorial, using a color palette of muted blues and greens for the free side and brighter, more dynamic purples, oranges, and teals for the paid side, emphasizing progression and enhanced capability.",
     "schedule_time": "",
     "added_at": "2026-11-29T21:53:34.769976",
-    "status": "pending",
-    "attempts": 0,
-    "last_error": ""
+    "status": "failed",
+    "attempts": 1,
+    "last_error": "401 Unauthorized: LinkedIn token has expired.\nFix: go to https://developer.linkedin.com/tools/oauth, generate a new token,\nthen update LINKEDIN_ACCESS_TOKEN in your GitHub Secrets or .env file.",
+    "updated_at": "2026-12-03T02:57:44.455796"
   },
   {
     "id": 49,
