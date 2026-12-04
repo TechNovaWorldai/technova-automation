@@ -680,8 +680,9 @@
     "image_prompt": "A dynamic, modern tech-editorial image illustrating the shift from broad AI tool knowledge to specialized application. In the foreground, a highly detailed, glowing abstract representation of a single, precisely crafted \"prompt\" (like a luminous, intricate blueprint or algorithm) stands prominently, surrounded by subtle, flowing data streams. In the background, blurred and receding, are generic, less defined representations of numerous AI tools or coding elements, symbolizing foundational knowledge that is now secondary to application. The color palette features deep blues, purples, and electric greens, with bright white highlights, conveying a focused, forward-thinking, and credible mood.",
     "schedule_time": "",
     "added_at": "2026-11-29T21:53:48.549488",
-    "status": "pending",
-    "attempts": 0,
-    "last_error": ""
+    "status": "failed",
+    "attempts": 1,
+    "last_error": "401 Unauthorized: LinkedIn token has expired.\nFix: go to https://developer.linkedin.com/tools/oauth, generate a new token,\nthen update LINKEDIN_ACCESS_TOKEN in your GitHub Secrets or .env file.",
+    "updated_at": "2026-12-04T04:43:26.795416"
   }
 ]
