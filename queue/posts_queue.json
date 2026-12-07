@@ -694,9 +694,10 @@
     "image_prompt": "A clean, modern editorial photograph features a split-screen perspective on a sleek wooden desk: on one side, a traditional terminal window of complex code is blurred out in deep shadow, while on the sharp-focus side, a colorful visual node-based workflow and graphical dashboard illustrate connecting business logic to AI systems. The color palette utilizes sophisticated charcoal grays and warm slate tones, accented by a single vibrant teal highlight glowing softly from the integration platform screen. The overall mood is strategic, focused, and professional, embodying a calm shift away from syntax-heavy frustration toward practical problem-solving.",
     "schedule_time": "",
     "added_at": "2026-12-06T21:59:25.004077",
-    "status": "pending",
-    "attempts": 0,
-    "last_error": ""
+    "status": "failed",
+    "attempts": 1,
+    "last_error": "401 Unauthorized: LinkedIn token has expired.\nFix: go to https://developer.linkedin.com/tools/oauth, generate a new token,\nthen update LINKEDIN_ACCESS_TOKEN in your GitHub Secrets or .env file.",
+    "updated_at": "2026-12-07T14:02:00.315791"
   },
   {
     "id": 51,
