@@ -708,9 +708,10 @@
     "image_prompt": "A clean, tech-editorial split-composition photograph showing a modern desk setup where a glowing code editor filled with software logic sits side-by-side with a sleek, minimalist model of a car steering wheel, symbolizing practical application over complex engine mechanics. The color palette features deep slate gray and charcoal backgrounds contrasted with sharp electric blue and warm amber accent lighting from minimalist desktop hardware. The mood is focused, professional, and builder-oriented, captured with a shallow depth of field in a sunlit industrial loft office.",
     "schedule_time": "",
     "added_at": "2026-12-06T21:59:29.124390",
-    "status": "pending",
-    "attempts": 0,
-    "last_error": ""
+    "status": "failed",
+    "attempts": 1,
+    "last_error": "401 Unauthorized: LinkedIn token has expired.\nFix: go to https://developer.linkedin.com/tools/oauth, generate a new token,\nthen update LINKEDIN_ACCESS_TOKEN in your GitHub Secrets or .env file.",
+    "updated_at": "2026-12-08T14:48:42.195307"
   },
   {
     "id": 52,
