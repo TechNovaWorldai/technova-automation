@@ -722,9 +722,10 @@
     "image_prompt": "A clean, modern tech-editorial photograph shot from a slightly elevated angle, showing a professional workspace where a person’s hands are arranging modular flowchart blocks and visual workflow icons on a sleek dark desk, completely bypassing traditional computer code editor screens. The composition is minimalist and structured, illuminated by soft natural light with a sophisticated color palette of slate gray, deep navy, and subtle copper accents. The mood is focused, practical, and forward-thinking, emphasizing tangible problem-solving over software programming.",
     "schedule_time": "",
     "added_at": "2026-12-06T21:59:36.202551",
-    "status": "pending",
-    "attempts": 0,
-    "last_error": ""
+    "status": "failed",
+    "attempts": 1,
+    "last_error": "401 Unauthorized: LinkedIn token has expired.\nFix: go to https://developer.linkedin.com/tools/oauth, generate a new token,\nthen update LINKEDIN_ACCESS_TOKEN in your GitHub Secrets or .env file.",
+    "updated_at": "2026-12-09T17:13:28.194451"
   },
   {
     "id": 53,
