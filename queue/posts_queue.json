@@ -736,9 +736,10 @@
     "image_prompt": "A clean, modern tech-editorial flat-lay photograph on a dark matte gray desk, featuring five distinct physical objects that symbolize practical AI learning: an open notebook with handwritten code annotations and debugging notes, a sleek laptop displaying a terminal window, a printed research paper with three highlighted bullet points, a smartphone showing an iterative prompt-engineering chat interface, and a personal timeline roadmap sketched on graph paper. The composition is arranged in an organized grid from a top-down perspective, illuminated by soft, neutral overhead studio lighting with subtle cool blue and warm amber accents. The overall mood is focused, intellectual, and professional, avoiding any cartoonish graphics or generic stock imagery.",
     "schedule_time": "",
     "added_at": "2026-12-06T21:59:40.848338",
-    "status": "pending",
-    "attempts": 0,
-    "last_error": ""
+    "status": "failed",
+    "attempts": 1,
+    "last_error": "401 Unauthorized: LinkedIn token has expired.\nFix: go to https://developer.linkedin.com/tools/oauth, generate a new token,\nthen update LINKEDIN_ACCESS_TOKEN in your GitHub Secrets or .env file.",
+    "updated_at": "2026-12-10T18:46:42.318413"
   },
   {
     "id": 54,
