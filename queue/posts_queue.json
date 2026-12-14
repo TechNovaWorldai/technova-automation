@@ -764,9 +764,10 @@
     "image_prompt": "A clean, modern tech-editorial workspace shot from a slightly high-angle perspective, showing a laptop displaying messy, raw code with an error log next to a glowing pipeline connecting to a stylized cloud server and a database icon. The color palette features a dark slate background contrasted with warm amber and teal accent lighting representing intense problem-solving energy. The composition focuses on the tactile reality of debugging and system building, creating a grounded, builder-focused mood completely free of artificial intelligence clichés or rendered text.",
     "schedule_time": "",
     "added_at": "2026-12-14T05:10:22.378173",
-    "status": "pending",
-    "attempts": 0,
-    "last_error": ""
+    "status": "failed",
+    "attempts": 1,
+    "last_error": "401 Unauthorized: LinkedIn token has expired.\nFix: go to https://developer.linkedin.com/tools/oauth, generate a new token,\nthen update LINKEDIN_ACCESS_TOKEN in your GitHub Secrets or .env file.",
+    "updated_at": "2026-12-14T19:55:08.570097"
   },
   {
     "id": 56,
