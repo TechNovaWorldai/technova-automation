@@ -1,17 +1,17 @@
-**NEWS COMMENTARY:**
+breaking: companies are dropping the "degree required" clause for AI engineering roles. portfolio beats pedigree every single time now. if you're transitioning into tech, build things instead of collecting certs. #ArtificialIntelligence #TechCareers
 
 ---
 
-**HOT TAKES:**
+most people learning AI spend 90% of their time on complex math and 10% on actual application. hot take: you don't need a PhD to build high-value AI products. focus on prompt engineering, APIs, and real problem-solving first. #AI #LearnToCode
 
 ---
 
-**QUESTION TWEETS:**
+honest question for anyone transitioning into tech right now: are you focusing more on building AI apps or learning machine learning theory? drop your current project below.
 
 ---
 
-**LIST TWEETS:**
+3 things your AI portfolio needs to stand out to recruiters:
 
 ---
 
-**CTA:**
+A deployed app (not just a GitHub repo)

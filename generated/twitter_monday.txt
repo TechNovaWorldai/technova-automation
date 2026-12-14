@@ -1,17 +1,17 @@
-Breaking: Major tech firms are dropping traditional CS degree requirements for AI roles.
+OpenAI just dropped a massive update, and everyone is panicking about job security. Heat level: MAXIMUM. The truth? AI isn't replacing developers. Developers using AI are replacing those who don't. Adapt or get left behind. #AI #TechNews
 
 ---
 
-Most people don't know this: You don't need a PhD to break into AI in 2024.
+Heat level: HIGH. Most people learning AI think they need a PhD in math to break into the industry. They don't. You need problem-solving skills, prompt engineering, and the ability to connect APIs. Stop overcomplicating your IT transition. #MachineLearning
 
 ---
 
-Would you rather spend 4 years getting a Computer Science degree or 6 months building 10 real-world AI applications?
+Heat level: MILD. Be honest: are you actually building projects, or are you just endlessly watching AI tutorial videos on YouTube? Reply with "Build" or "Watch". Time to level up. #ArtificialIntelligence
 
 ---
 
-3 ways to fast-track your AI career today:
+Heat level: CRITICAL. 3 steps to future-proof your IT career today:
 
 ---
 
-Master prompt engineering & RAG pipelines
+Pick one LLM framework and master it completely.
