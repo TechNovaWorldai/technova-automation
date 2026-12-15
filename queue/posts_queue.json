@@ -778,9 +778,10 @@
     "image_prompt": "A split-composition editorial photograph contrasting a cluttered desk covered in dense lines of raw computer code on multiple monitors with a clean, illuminated workspace showing a glowing holographic architecture diagram of connected APIs, vector databases, and integrated machine learning workflows. The color palette features a sophisticated dark slate and deep navy background accented by precise amber and teal lighting highlights on the modern hardware and architectural nodes. The mood is professional, analytical, and forward-looking, captured in a sleek tech-editorial style with a shallow depth of field focusing sharply on the transition from traditional coding to systems integration.",
     "schedule_time": "",
     "added_at": "2026-12-14T05:10:26.077014",
-    "status": "pending",
-    "attempts": 0,
-    "last_error": ""
+    "status": "failed",
+    "attempts": 1,
+    "last_error": "401 Unauthorized: LinkedIn token has expired.\nFix: go to https://developer.linkedin.com/tools/oauth, generate a new token,\nthen update LINKEDIN_ACCESS_TOKEN in your GitHub Secrets or .env file.",
+    "updated_at": "2026-12-15T23:42:09.670381"
   },
   {
     "id": 57,
