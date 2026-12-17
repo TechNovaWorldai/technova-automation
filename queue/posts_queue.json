@@ -806,8 +806,9 @@
     "image_prompt": "A clean, modern tech-editorial photograph capturing the transition from passive learning to active creation, featuring a split-composition desk setup. On the left, a sleek laptop displays complex glowing video player timelines in dim, comfortable lighting representing tutorial hell. On the right, a brightly lit workspace shows hands actively wiring hardware or testing code interfaces that connect to live deployment environments, emphasizing real-world building and debugging. The color palette contrasts cool blue shadows on the passive side with sharp, warm amber and crisp white task lighting on the active creation side, conveying a grounded, builder-focused mood without any visible text or UI elements.",
     "schedule_time": "",
     "added_at": "2026-12-14T05:10:35.913717",
-    "status": "pending",
-    "attempts": 0,
-    "last_error": ""
+    "status": "failed",
+    "attempts": 1,
+    "last_error": "401 Unauthorized: LinkedIn token has expired.\nFix: go to https://developer.linkedin.com/tools/oauth, generate a new token,\nthen update LINKEDIN_ACCESS_TOKEN in your GitHub Secrets or .env file.",
+    "updated_at": "2026-12-17T10:23:13.629350"
   }
 ]
