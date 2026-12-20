@@ -810,5 +810,70 @@
     "attempts": 1,
     "last_error": "401 Unauthorized: LinkedIn token has expired.\nFix: go to https://developer.linkedin.com/tools/oauth, generate a new token,\nthen update LINKEDIN_ACCESS_TOKEN in your GitHub Secrets or .env file.",
     "updated_at": "2026-12-17T10:23:13.629350"
+  },
+  {
+    "id": 59,
+    "platform": "linkedin",
+    "content": "Stop learning Python. Do this instead:\n\n#AICareers\n\n⚠️ Not every tutorial will get you hired today — focus on problem-solving first.\n\nThe AI job market is shifting faster than any tech wave we have seen before. Companies are no longer looking for people who can just write basic code or copy prompts from a blog. They want professionals who understand how to connect business problems to intelligent systems. \n\nWhen I made the switch into tech, I spent months memorizing syntax and building toy projects that nobody used. It felt productive, but it did not move the needle. \n\nThe turning point came when I stopped treating AI as a programming exercise and started treating it as a product strategy. I began taking messy real-world datasets, cleaning them up, and building functional prototypes that actually automated manual workflows for local businesses. \n\nThat shift in perspective changed everything. Interviews stopped being about my lack of a traditional computer science degree and started being about the actual value I could deliver on day one. \n\nIf you are trying to break into the industry right now, put down the endless video courses for a weekend. Pick one annoying inefficiency in your current job or daily life and build a simple AI-powered solution to fix it. \n\nThat single messy project on your portfolio will teach you more than ten certificates ever could. Recruiters can spot tutorial code from a mile away, but they notice practical execution immediately. \n\nWhat's your experience with breaking into AI?\n\n#TechNovaWorld #MachineLearning #TechCareers #FutureOfWork #ArtificialIntelligence",
+    "topic": "🔥 Heat level:",
+    "image_path": "",
+    "image_prompt": "A clean, modern overhead editorial photograph showing a split workspace: on the left side, a neat stack of generic online video certificates sits discarded next to a closed laptop, while on the right side, a messy desk features an open notebook filled with handwritten business workflow diagrams alongside a glowing screen displaying live prototype code and data charts. The color palette utilizes muted slate grays and deep charcoals contrasted by a sharp, warm amber task-lighting glow that highlights the practical prototyping area. The mood is serious, pragmatic, and builder-focused, capturing the tangible shift from passive tutorial learning to real-world problem solving.",
+    "schedule_time": "",
+    "added_at": "2026-12-20T18:40:39.916495",
+    "status": "pending",
+    "attempts": 0,
+    "last_error": ""
+  },
+  {
+    "id": 60,
+    "platform": "linkedin",
+    "content": "Stop learning Python. Do this instead:\n\n#AICareers\n\n⚠️ Not every AI role requires you to write complex code from scratch\n\nThe biggest myth in tech right now is that you need a computer science degree to break into artificial intelligence. \n\nThousands of professionals are transitioning into high-paying AI roles without ever building a neural network from the ground up. \n\nThe secret isn't coding. It is problem formulation and prompt engineering. Companies are desperate for people who understand business logic and know how to bridge the gap between human needs and machine capabilities. \n\nIf you spend all your time memorizing syntax, you miss the bigger picture. The tools are abstracting the code away faster than ever before. \n\nFocus on understanding data flows, evaluation metrics, and domain-specific use cases. That is where the real value lies, and that is what hiring managers actually care about when they review your portfolio.\n\nWhat's your experience with transitioning into tech so far?\n\n#TechNovaworld #MachineLearning #FutureOfWork #TechSkills",
+    "topic": "Why trending:",
+    "image_path": "",
+    "image_prompt": "A tech-editorial photograph features a professional in a modern, sunlit workspace leaning over a large, tactile desk where abstract physical blocks and glowing data-flow pathways are being connected by hand, symbolizing business logic and problem formulation rather than writing code. The composition is a clean, top-down angled shot focusing on the human hands manipulating the architecture of ideas, with sleek digital interface projections subtly hovering above the desk in soft focus. The color palette consists of sophisticated slate grays, warm natural wood tones, and subtle accents of electric teal, creating a credible, builder-focused, and intellectual mood.",
+    "schedule_time": "",
+    "added_at": "2026-12-20T18:40:48.327115",
+    "status": "pending",
+    "attempts": 0,
+    "last_error": ""
+  },
+  {
+    "id": 61,
+    "platform": "linkedin",
+    "content": "Stop learning Python. Do this instead:\nFocus on system architecture before writing a single line of code.\n\n#AICareers\n\n⚠️ This won't teach you syntax overnight, but it will save you months of wasted effort\n\nMost people trying to break into AI make the exact same mistake. They spend six months grinding through complex algorithms and deep math, only to realize they have no idea how to build an actual product. \n\nThe industry doesn't need another person who can memorize code. It needs problem solvers who understand how to connect AI APIs, manage data pipelines, and design scalable systems that deliver real business value.\n\nWhen you shift your perspective from being a pure coder to becoming an AI architect, everything changes. You start seeing the big picture. You learn how to leverage pre-built models and orchestration frameworks to ship products in days instead of months.\n\nThis is the exact angle we focus on at TechNova World. We help career switchers bypass the unnecessary academic friction and focus on the high-impact skills that companies are actually hiring for right now. \n\nYou don't need a computer science degree to succeed in this space. You just need the right roadmap and a willingness to build things that matter.\n\nWhat's your experience with transitioning into the tech industry so far?\n\n#TechNovaWorld #TechCareers #MachineLearning #FutureOfWork",
+    "topic": "TechNova angle:",
+    "image_path": "",
+    "image_prompt": "A clean, modern editorial-style photograph features a person standing before a large, translucent glass wall in a minimalist workspace, where a glowing, interconnected schematic of data pipelines and API nodes is mapped out with subtle white and cyan light lines. The individual stands back with a thoughtful posture, studying the high-level system architecture rather than typing at a keyboard, emphasizing product design over raw code. The color palette consists of deep slate grays, matte blacks, and focused accents of electric cyan, creating a professional, builder-focused atmosphere.",
+    "schedule_time": "",
+    "added_at": "2026-12-20T18:40:59.154730",
+    "status": "pending",
+    "attempts": 0,
+    "last_error": ""
+  },
+  {
+    "id": 62,
+    "platform": "linkedin",
+    "content": "Stop learning Python. Do this instead:\n\n#AICareers\n\n⚠️ Not every beginner needs to code from day one to break into tech\n\nMost people trying to break into AI make the same fatal mistake. They spend six months grinding through abstract syntax, complex data structures, and heavy math before ever touching a real model. \n\nBy the time they build their first portfolio project, the landscape has completely shifted beneath their feet. The best platform for learning today isn't a traditional coding bootcamp or a massive open online course with a 5% completion rate. \n\nIt is the ecosystem of low-code AI builders, prompt engineering sandboxes, and agentic workflow tools where you can see results in minutes, not months. When you start by building actual workflows and solving real business problems with no-code tools, you develop the product intuition that employers are desperately fighting over. \n\nOnce you understand what AI can do and how to orchestrate it, learning the underlying code to customize it becomes ten times easier because you finally have a practical context for why you are writing those functions. \n\nWhich one are you trying first?\n\n#MachineLearning #TechCareers #FutureOfWork #DeepLearning",
+    "topic": "Best platform:",
+    "image_path": "",
+    "image_prompt": "A clean, tech-editorial photograph capturing a split-screen workspace on a sleek wooden desk, where the left side shows a chaotic tangle of glowing green code on a dark monitor, while the right side displays an organized, intuitive visual flowchart of connected blocks and nodes glowing with a warm orange light. The composition uses a shallow depth of field focusing on hands arranging modular digital building blocks on a tablet, symbolizing the shift from abstract syntax to practical workflow creation. The color palette features deep charcoal and slate grey contrasted with vibrant amber and soft teal accents, creating a modern, focused, and professional atmosphere.",
+    "schedule_time": "",
+    "added_at": "2026-12-20T18:41:05.911366",
+    "status": "pending",
+    "attempts": 0,
+    "last_error": ""
+  },
+  {
+    "id": 63,
+    "platform": "linkedin",
+    "content": "What if AI could explain complex code to you in plain English?\n\n#AIContent\n\n⚠️ Not every tutorial is worth your time — pick your formats wisely\n\nMost people transitioning into AI make one fatal mistake. They consume the exact same type of content all day long. They read endless long-form theory or watch surface-level 60-second clips. \n\nThe secret to actually breaking into the tech industry is mixing your content types strategically. When you combine deep architecture breakdowns with hands-on coding demos and conceptual diagrams, your brain builds actual competence instead of just the illusion of knowledge.\n\nIf you are trying to learn machine learning right now, you need to step away from the endless video playlists. Start mixing interactive notebooks with high-level conceptual essays and raw documentation reading. \n\nVariety is the ultimate catalyst for retention. When you force your brain to process information through different lenses, the concepts finally stick and you stop feeling like an imposter.\n\nWhat tool surprised you the most?\n\n#TechNovaworld #MachineLearning #CareerTransition #LearnAI #ArtificialIntelligence",
+    "topic": "Content type:",
+    "image_path": "",
+    "image_prompt": "",
+    "schedule_time": "",
+    "added_at": "2026-12-20T18:41:35.793640",
+    "status": "pending",
+    "attempts": 0,
+    "last_error": ""
   }
 ]

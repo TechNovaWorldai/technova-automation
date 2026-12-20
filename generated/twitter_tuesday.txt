@@ -1,17 +1,17 @@
-OpenAI just dropped a massive update, and everyone is missing the real shift. It’s no longer about raw computing power—it’s about agentic workflows executing multi-step tasks autonomously. Adapt now or get left behind. #ArtificialIntelligence #TechNews
+Breaking: Major tech layoffs continue, but AI engineering job postings are up 300% this quarter. The market isn't shrinking; it's shifting. If you're transitioning to tech right now, learn agentic workflows, not basic CRUD apps. #AI #TechCareers
 
 ---
 
-Most people learning AI think they need a PhD in machine learning to land a tech job. They don't. The highest demand right now is for prompt engineers and integration specialists who can connect LLMs to real business problems. #AI #TechCareers
+Most people don't know that getting hired in AI has very little to do with having a PhD anymore. Companies care about one thing: Can you ship a working RAG pipeline this week? Portfolio beats pedigree every single time. #ArtificialIntelligence
 
 ---
 
-Are you building your first AI portfolio project, or are you still stuck watching endless tutorial videos? Be honest. #LearnAI #CodeNewbie
+Hot take: Are you spending more time watching AI tutorial videos than actually building things?
 
 ---
 
-3 steps to future-proof your IT career with AI:
+How to transition into AI without a CS degree in 3 steps:
 
 ---
 
-Master API integrations over basic coding.
+Master prompt engineering & API integrations

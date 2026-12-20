@@ -1,17 +1,17 @@
-breaking: companies are dropping the "degree required" clause for AI engineering roles. portfolio beats pedigree every single time now. if you're transitioning into tech, build things instead of collecting certs. #ArtificialIntelligence #TechCareers
+BREAKING: Generative AI text models are suddenly being outperformed in retention tests by multi-modal agents. If you're transitioning into AI, stop focusing only on NLP. The industry is pivoting fast. #ArtificialIntelligence #TechNews
 
 ---
 
-most people learning AI spend 90% of their time on complex math and 10% on actual application. hot take: you don't need a PhD to build high-value AI products. focus on prompt engineering, APIs, and real problem-solving first. #AI #LearnToCode
+Most people breaking into AI waste months building complex neural nets from scratch. Here’s the reality: 90% of industry roles need you to know how to effectively chain existing APIs and manage vector databases. Work smarter, not harder. #MachineLearning #TechCareers
 
 ---
 
-honest question for anyone transitioning into tech right now: are you focusing more on building AI apps or learning machine learning theory? drop your current project below.
+Honest question for those transitioning into IT right now: Are you focusing your study time more on traditional coding or prompt engineering/LLM orchestration? Drop your current focus below. 👇 #AI #TechCareers
 
 ---
 
-3 things your AI portfolio needs to stand out to recruiters:
+3 steps to future-proof your AI learning path:
 
 ---
 
-A deployed app (not just a GitHub repo)
+Master Python basics & API integration
