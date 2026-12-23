@@ -848,9 +848,10 @@
     "image_prompt": "A clean, modern editorial-style photograph features a person standing before a large, translucent glass wall in a minimalist workspace, where a glowing, interconnected schematic of data pipelines and API nodes is mapped out with subtle white and cyan light lines. The individual stands back with a thoughtful posture, studying the high-level system architecture rather than typing at a keyboard, emphasizing product design over raw code. The color palette consists of deep slate grays, matte blacks, and focused accents of electric cyan, creating a professional, builder-focused atmosphere.",
     "schedule_time": "",
     "added_at": "2026-12-20T18:40:59.154730",
-    "status": "pending",
-    "attempts": 0,
-    "last_error": ""
+    "status": "failed",
+    "attempts": 1,
+    "last_error": "401 Unauthorized: LinkedIn token has expired.\nFix: go to https://developer.linkedin.com/tools/oauth, generate a new token,\nthen update LINKEDIN_ACCESS_TOKEN in your GitHub Secrets or .env file.",
+    "updated_at": "2026-12-23T10:43:15.880712"
   },
   {
     "id": 62,
