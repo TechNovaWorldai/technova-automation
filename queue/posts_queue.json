@@ -862,9 +862,10 @@
     "image_prompt": "A clean, tech-editorial photograph capturing a split-screen workspace on a sleek wooden desk, where the left side shows a chaotic tangle of glowing green code on a dark monitor, while the right side displays an organized, intuitive visual flowchart of connected blocks and nodes glowing with a warm orange light. The composition uses a shallow depth of field focusing on hands arranging modular digital building blocks on a tablet, symbolizing the shift from abstract syntax to practical workflow creation. The color palette features deep charcoal and slate grey contrasted with vibrant amber and soft teal accents, creating a modern, focused, and professional atmosphere.",
     "schedule_time": "",
     "added_at": "2026-12-20T18:41:05.911366",
-    "status": "pending",
-    "attempts": 0,
-    "last_error": ""
+    "status": "failed",
+    "attempts": 1,
+    "last_error": "401 Unauthorized: LinkedIn token has expired.\nFix: go to https://developer.linkedin.com/tools/oauth, generate a new token,\nthen update LINKEDIN_ACCESS_TOKEN in your GitHub Secrets or .env file.",
+    "updated_at": "2026-12-24T10:49:55.450886"
   },
   {
     "id": 63,
