@@ -880,5 +880,57 @@
     "attempts": 1,
     "last_error": "401 Unauthorized: LinkedIn token has expired.\nFix: go to https://developer.linkedin.com/tools/oauth, generate a new token,\nthen update LINKEDIN_ACCESS_TOKEN in your GitHub Secrets or .env file.",
     "updated_at": "2026-12-25T10:58:27.416970"
+  },
+  {
+    "id": 64,
+    "platform": "linkedin",
+    "content": "Stop learning Python. Do this instead:\nFocus on problem-solving and prompt architecture first.\n\n#AICareers\n\n⚠️ Not a magic shortcut — you still need to understand logic and system design\n\nThe job market is shifting faster than ever. When people try to break into AI, they usually start by downloading massive textbooks or spending months memorizing syntax. \n\nThey get burned out before they even build a single working prototype. \n\nThe truth is that modern AI tools allow you to generate code, structure databases, and build workflows using natural language. The bottleneck is no longer your ability to type code from memory. \n\nThe real bottleneck is knowing what to build, how to break down complex problems, and how to guide the AI to the correct output. \n\nWhen you shift your mindset from a pure coder to an AI orchestrator, your learning curve drops dramatically. You start shipping projects in days instead of months, creating a portfolio that actually catches the eye of hiring managers. \n\nIf you want to transition into tech this year, stop treating AI as a mere toy and start treating it as your primary development partner. \n\nWhat tool surprised you the most?\n\n#MachineLearning #TechTransition #LearnAI #FutureOfWork",
+    "topic": "🔥 Heat level:",
+    "image_path": "",
+    "image_prompt": "A clean, tech-editorial photograph from a high-angle perspective, showing a sleek wooden desk where a modern laptop displays a complex, glowing architectural diagram of interconnected nodes and workflows rather than lines of raw code. Next to the laptop, a pair of blueprints and a minimalist notebook with hand-drawn logical flowcharts sit beside a warm desk lamp, casting soft shadows. The color palette is composed of deep charcoal gray, warm wood tones, and subtle accents of electric blue and amber light, creating a focused, sophisticated, and builder-driven atmosphere.",
+    "schedule_time": "",
+    "added_at": "2026-12-27T18:59:46.403367",
+    "status": "pending",
+    "attempts": 0,
+    "last_error": ""
+  },
+  {
+    "id": 65,
+    "platform": "linkedin",
+    "content": "Stop learning Python. Do this instead:\n\n#AICareers\n\n⚠️ Not every AI role requires you to write code from scratch\n\nThe biggest misconception in the tech world today is that transitioning into AI means you need a computer science degree and years of software engineering background. \n\nThousands of professionals are successfully pivoting into artificial intelligence without writing a single line of complex code. They are focusing on prompt engineering, AI product management, data curation, and workflow automation. \n\nCompanies are desperate for translators who understand both business problems and AI capabilities. Instead of spending six months debugging syntax, you should be learning how to integrate existing AI APIs and tools to solve real-world industry challenges. \n\nThe barrier to entry is lower than you think, but the strategy has completely shifted. Focus on building complete solutions rather than memorizing algorithms, and you will outpace traditional developers who are just starting to explore the space.\n\nWhat's your experience with transitioning into AI?\n\n#TechNovaWorld #MachineLearning #TechCareers #FutureOfWork",
+    "topic": "Why trending:",
+    "image_path": "",
+    "image_prompt": "A clean, modern tech-editorial workspace shot from a slightly high angle, featuring a split conceptual setup on a dark matte desk. On one side, a sleek laptop displays abstract visual nodes and puzzle-piece block connectors representing workflow integration, while the other side shows a soft-focus background with a person confidently sketching a business strategy blueprint on a glass whiteboard. The color palette consists of deep slate grays, warm charcoal, and vibrant teal and amber accent lighting that highlights human-AI collaboration without relying on generic code screens. The overall mood is credible, strategic, and focused on modern solution-building rather than traditional software coding.",
+    "schedule_time": "",
+    "added_at": "2026-12-27T18:59:55.787326",
+    "status": "pending",
+    "attempts": 0,
+    "last_error": ""
+  },
+  {
+    "id": 66,
+    "platform": "linkedin",
+    "content": "Most people waste 3 months searching for the \"best\" AI platform.\n\nStop collecting tutorials. Pick one tool and build something today.\n\n#AICareers\n\n⚠️ This won't replace actual coding fundamentals, but it will accelerate your learning\n\nTransitioning into artificial intelligence feels overwhelming because the ecosystem changes every single week. \n\nYou open YouTube, see twenty new tool reviews, and freeze before writing a single line of code.\n\nThe secret isn't finding the ultimate platform that does everything for you. \n\nThe secret is committing to one environment until you understand its limits.\n\nWhether you choose Google Colab, OpenAI's API, or Hugging Face, depth beats breadth every time.\n\nWhen you master one interface, moving to the next takes days instead of months.\n\nEmployers do not care if you tried fifty different platforms on your resume.\n\nThey want to see that you actually shipped a working project from scratch using one.\n\nWhat tool surprised you the most?\n\n#MachineLearning #TechCareers #DeepLearning #FutureOfWork",
+    "topic": "Best platform:",
+    "image_path": "",
+    "image_prompt": "A modern, minimalist tech-editorial workspace shot from a top-down angle, featuring a clean wooden desk with a single laptop displaying a glowing, focused code interface in a dark mode environment. Surrounding the laptop are neatly arranged physical elements representing depth over clutter: a single open notebook with handwritten architecture diagrams, a warm desk lamp casting a focused pool of light, and an empty cup of coffee, deliberately devoid of the chaotic piles of scattered papers or dozens of glowing screens that symbolize distraction. The color palette consists of deep slate grays, warm wood tones, and a single accent of crisp electric blue from the screen, establishing a mood of intense, calm concentration and deliberate action.",
+    "schedule_time": "",
+    "added_at": "2026-12-27T19:00:28.113628",
+    "status": "pending",
+    "attempts": 0,
+    "last_error": ""
+  },
+  {
+    "id": 67,
+    "platform": "linkedin",
+    "content": "What if the secret to breaking into AI isn't learning more, but changing *how* you consume information?\n\n#AICareers\n\n⚠️ This won't work if you just read theory all day — you have to build\n\nMost people transitioning into tech get stuck in an endless loop of passive learning. They watch endless tutorials, read deep research papers, and collect certificates like Pokémon cards. But when they open an IDE, they freeze.\n\nThe breakthrough happens the moment you shift your content diet. You need to stop treating AI learning like watching Netflix and start treating it like an interactive lab. \n\nHere is the breakdown of the three content types that actually move the needle: First, code walkthroughs where you break down someone else's GitHub repo line by line. Second, failure case studies that show why a model hallucinated or overfit. Third, raw documentation reads where you learn to parse API updates before YouTubers make videos about them.\n\nWhen you consume content that forces you to type, debug, and break things, your brain stops feeling overwhelmed. You stop being a spectator in the AI revolution and start becoming a practitioner. Tech companies do not hire people who can summarize articles. They hire people who can fix broken prompts and deploy messy models. \n\nWhich of these three content types are you trying first today?\n\n#MachineLearning #TechTransition #LearnAI #FutureOfWork",
+    "topic": "Content type:",
+    "image_path": "",
+    "image_prompt": "A tech-editorial photograph of a developer's desk at night, illuminated by the dual glow of a wide monitor displaying a complex GitHub code repository and raw API documentation, alongside a warm desk lamp. In the foreground, a pair of hands actively types on a mechanical keyboard next to a notebook filled with hand-written architecture diagrams and debugging notes, deliberately avoiding any visible certificates or passive video players. The color palette features deep charcoal and slate blues contrasted with sharp amber and teal screen highlights, creating a focused, hands-on builder atmosphere.",
+    "schedule_time": "",
+    "added_at": "2026-12-27T19:00:40.129744",
+    "status": "pending",
+    "attempts": 0,
+    "last_error": ""
   }
 ]

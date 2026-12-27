@@ -1,17 +1,17 @@
-BREAKING: Junior AI roles are shifting from pure Python coders to prompt engineers & workflow architects.
+OpenAI just dropped a massive update, but everyone is missing the real shift: AI tooling is no longer for engineers only. Non-tech folks are building apps in hours. The barrier to entry is gone. #ArtificialIntelligence #TechNews
 
 ---
 
-Most people don't know that 80% of AI career transitions fail because of tutorial hell, not lack of math skills.
+Most people trying to break into AI waste 6 months watching YouTube tutorials. The secret? Stop consuming and start building broken things. Break an API, fix a hallucination, ship a ugly UI. That’s how you actually learn. #AI
 
 ---
 
-Which is holding back your AI career more right now: Imposter syndrome or lack of hands-on projects?
+Hot take: Should you learn Python or prompt engineering first if you're transitioning to tech right now? Reply with your pick and why. #TechCareers
 
 ---
 
-3 steps to future-proof your tech career using AI:
+3 steps to land your first AI role without a CS degree:
 
 ---
 
-Master one AI tool deeply instead of ten superficially.
+Build 3 projects solving real local business problems.
