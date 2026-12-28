@@ -890,9 +890,10 @@
     "image_prompt": "A clean, tech-editorial photograph from a high-angle perspective, showing a sleek wooden desk where a modern laptop displays a complex, glowing architectural diagram of interconnected nodes and workflows rather than lines of raw code. Next to the laptop, a pair of blueprints and a minimalist notebook with hand-drawn logical flowcharts sit beside a warm desk lamp, casting soft shadows. The color palette is composed of deep charcoal gray, warm wood tones, and subtle accents of electric blue and amber light, creating a focused, sophisticated, and builder-driven atmosphere.",
     "schedule_time": "",
     "added_at": "2026-12-27T18:59:46.403367",
-    "status": "pending",
-    "attempts": 0,
-    "last_error": ""
+    "status": "failed",
+    "attempts": 1,
+    "last_error": "401 Unauthorized: LinkedIn token has expired.\nFix: go to https://developer.linkedin.com/tools/oauth, generate a new token,\nthen update LINKEDIN_ACCESS_TOKEN in your GitHub Secrets or .env file.",
+    "updated_at": "2026-12-28T12:13:35.974063"
   },
   {
     "id": 65,
