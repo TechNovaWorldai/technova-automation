@@ -904,9 +904,10 @@
     "image_prompt": "A clean, modern tech-editorial workspace shot from a slightly high angle, featuring a split conceptual setup on a dark matte desk. On one side, a sleek laptop displays abstract visual nodes and puzzle-piece block connectors representing workflow integration, while the other side shows a soft-focus background with a person confidently sketching a business strategy blueprint on a glass whiteboard. The color palette consists of deep slate grays, warm charcoal, and vibrant teal and amber accent lighting that highlights human-AI collaboration without relying on generic code screens. The overall mood is credible, strategic, and focused on modern solution-building rather than traditional software coding.",
     "schedule_time": "",
     "added_at": "2026-12-27T18:59:55.787326",
-    "status": "pending",
-    "attempts": 0,
-    "last_error": ""
+    "status": "failed",
+    "attempts": 1,
+    "last_error": "401 Unauthorized: LinkedIn token has expired.\nFix: go to https://developer.linkedin.com/tools/oauth, generate a new token,\nthen update LINKEDIN_ACCESS_TOKEN in your GitHub Secrets or .env file.",
+    "updated_at": "2026-12-29T11:30:09.913544"
   },
   {
     "id": 66,
