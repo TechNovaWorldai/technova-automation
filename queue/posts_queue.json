@@ -918,9 +918,10 @@
     "image_prompt": "A modern, minimalist tech-editorial workspace shot from a top-down angle, featuring a clean wooden desk with a single laptop displaying a glowing, focused code interface in a dark mode environment. Surrounding the laptop are neatly arranged physical elements representing depth over clutter: a single open notebook with handwritten architecture diagrams, a warm desk lamp casting a focused pool of light, and an empty cup of coffee, deliberately devoid of the chaotic piles of scattered papers or dozens of glowing screens that symbolize distraction. The color palette consists of deep slate grays, warm wood tones, and a single accent of crisp electric blue from the screen, establishing a mood of intense, calm concentration and deliberate action.",
     "schedule_time": "",
     "added_at": "2026-12-27T19:00:28.113628",
-    "status": "pending",
-    "attempts": 0,
-    "last_error": ""
+    "status": "failed",
+    "attempts": 1,
+    "last_error": "401 Unauthorized: LinkedIn token has expired.\nFix: go to https://developer.linkedin.com/tools/oauth, generate a new token,\nthen update LINKEDIN_ACCESS_TOKEN in your GitHub Secrets or .env file.",
+    "updated_at": "2026-12-30T11:08:42.365998"
   },
   {
     "id": 67,
